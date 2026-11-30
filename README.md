@@ -24,6 +24,7 @@ Mantido por **Victor H. Correa**, desenvolvedor Oracle PL/SQL.
 - [Calculadora RTC Fácil](#calculadora-rtc-fácil)
 - [Observatório de Pontualidade Aérea](#observatório-de-pontualidade-aérea)
 - [HONK!](#honk)
+- [JasperLivre](#jasperlivre)
 - [Plataformas](#plataformas)
 - [Autoria e identidades nos repositórios](#autoria-e-identidades-nos-repositórios)
 - [Princípios](#princípios)
@@ -38,6 +39,7 @@ Mantido por **Victor H. Correa**, desenvolvedor Oracle PL/SQL.
 | [**Calculadora RTC Fácil**](#calculadora-rtc-fácil) | Empresas, contadores e equipes de ERP | CBS, IBS e Imposto Seletivo da Reforma Tributária com a calculadora oficial da Receita Federal, numa tela simples. | Java, JavaScript |
 | [**Observatório de Pontualidade Aérea**](#observatório-de-pontualidade-aérea) | Analistas de dados e desenvolvedores Oracle | Pontualidade das companhias aéreas a partir dos dados abertos da ANAC, com aplicação web e API REST. | Oracle PL/SQL, APEX |
 | [**HONK!**](#honk) | Quem gosta de jogos e quem estuda SQL | Roguelite cômico em xilogravura de cordel: um ganso acordou com ódio. O motor do jogo é um banco de dados. | SQL (DuckDB-WASM), JavaScript |
+| [**JasperLivre**](#jasperlivre) | Equipes de TI, de ERP e desenvolvedores Java | Editor de relatórios JasperReports no formato da página impressa, que compila o `.jasper` com a mesma versão do seu sistema. | Java (Swing) |
 
 ---
 
@@ -140,16 +142,41 @@ O jogo não tem fim: são cinco mundos por ciclo (Parque, Fazenda, Feira, Shoppi
 
 ---
 
+## JasperLivre
+
+Editor **livre** de relatórios **JasperReports**, para quem mantém os relatórios `.jrxml` de ERPs e sistemas internos sem depender do Jaspersoft Studio, que fechou o código a partir da versão 6.21. Mostra o relatório **no formato da página impressa**, em retrato ou paisagem, com as seções empilhadas como no Crystal Reports, e **compila o `.jasper` com a mesma versão da biblioteca usada pelo seu sistema**, detectada sozinha ao abrir o arquivo. Tem **instaladores com ícone** para Windows, Debian/Ubuntu e Fedora, com o Java e o JasperReports embutidos: abre pelo menu, sem terminal e sem internet.
+
+![Java](https://img.shields.io/badge/Java-Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JasperReports](https://img.shields.io/badge/JasperReports-6.x-2F6FB2?style=flat-square)
+![Área](https://img.shields.io/badge/área-relatórios%20e%20ERP-37474F?style=flat-square)
+[![Versão](https://img.shields.io/github/v/release/Jano-Projects/jasperlivre?style=flat-square&label=versão&color=2F6FB2)](https://github.com/Jano-Projects/jasperlivre/releases/latest)
+[![Testes](https://img.shields.io/github/actions/workflow/status/Jano-Projects/jasperlivre/testes.yml?style=flat-square&label=testes)](https://github.com/Jano-Projects/jasperlivre/actions)
+[![Downloads](https://img.shields.io/github/downloads/Jano-Projects/jasperlivre/total?style=flat-square&label=downloads&color=1C2B33)](https://github.com/Jano-Projects/jasperlivre/releases)
+
+| Repositório | Conteúdo | Atividade |
+|---|---|---|
+| [**jasperlivre**](https://github.com/Jano-Projects/jasperlivre) | Editor visual e em XML, compilação isolada por versão do JasperReports, testes com compilação real e instaladores para Windows, Debian/Ubuntu e Fedora. | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/jasperlivre?style=flat-square&label=atualizado) |
+
+**O que dá para fazer:**
+- abrir um `.jrxml` e ver a folha em tamanho real, com margens, réguas em centímetros e a prévia da página impressa;
+- mover, redimensionar e formatar textos e campos, criar colunas a partir dos campos da consulta SQL e trocar entre retrato e paisagem;
+- editar o mesmo relatório em XML, sempre sincronizado com o designer;
+- compilar o `.jasper` com a versão do JasperReports do seu sistema, inclusive importando as bibliotecas da pasta do próprio ERP.
+
+**[⬇ Baixar o JasperLivre](https://github.com/Jano-Projects/jasperlivre/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`) e Fedora (`.rpm`), cada um homologado automaticamente antes de ser publicado, com a compilação de um relatório de verdade.
+
+---
+
 ## Plataformas
 
-| Sistema | Aprendiz | Calculadora RTC Fácil | Observatório (Docker) | HONK! |
-|---|:---:|:---:|:---:|:---:|
-| Windows 10/11 | ✅ | ✅ | com Docker Desktop | ✅ |
-| Fedora (versão atual) | ✅ | ✅ | ✅ | ✅ |
-| Ubuntu (versão atual) | ✅ | ✅ | ✅ | ✅ |
-| Debian (estável) | ✅ | ✅ | ✅ | ✅ |
-| macOS | — | — | — | ✅ |
-| **Instalador com ícone** | — | ✅ | — | ✅ |
+| Sistema | Aprendiz | Calculadora RTC Fácil | Observatório (Docker) | HONK! | JasperLivre |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Windows 10/11 | ✅ | ✅ | com Docker Desktop | ✅ | ✅ |
+| Fedora (versão atual) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ubuntu (versão atual) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Debian (estável) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| macOS | — | — | — | ✅ | — |
+| **Instalador com ícone** | — | ✅ | — | ✅ | ✅ |
 
 ---
 
@@ -159,8 +186,8 @@ Todos os projetos deste perfil são criados e mantidos por uma única pessoa. No
 
 | Identidade | Onde aparece | Quem é |
 |---|---|---|
-| **Victor H. Correa** | aprendiz-dev, aprendiz-addons, aviation-otp-observatory, aviation-otp-apex, honk | Eu. É o nome usado nos commits feitos das minhas máquinas de desenvolvimento. |
-| **Victor Hugo dos Santos Correa** | README e licença dos projetos de aviação e do HONK! | Eu, com o nome completo, como autor e titular dos direitos. |
+| **Victor H. Correa** | aprendiz-dev, aprendiz-addons, aviation-otp-observatory, aviation-otp-apex, honk, jasperlivre | Eu. É o nome usado nos commits feitos das minhas máquinas de desenvolvimento. |
+| **Victor Hugo dos Santos Correa** | README e licença dos projetos de aviação, do HONK! e do JasperLivre | Eu, com o nome completo, como autor e titular dos direitos. |
 | **Jano-Projects** | calculadora-rtc-facil | Eu, com o nome da conta da organização. |
 | **Projeto Jano** | este perfil, aprendiz-dev, aprendiz-addons | Eu, em edições feitas direto pelo site do GitHub. |
 | **GitHub** | commits feitos pelo site | Assinatura automática da plataforma nas edições feitas pelo navegador. Não é outra pessoa. |
