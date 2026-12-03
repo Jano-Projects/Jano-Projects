@@ -23,7 +23,7 @@ Mantido por **Victor H. Correa**, desenvolvedor Oracle PL/SQL.
 - [🛠️ Ferramentas para usar no dia a dia](#ferramentas-para-usar-no-dia-a-dia)
   - [Calculadora RTC Fácil](#calculadora-rtc-fácil)
   - [JasperLivre](#jasperlivre)
-- [🧠 IA pessoal em desenvolvimento](#ia-pessoal-em-desenvolvimento)
+- [🧠 IA pessoal](#ia-pessoal)
   - [Aprendiz](#aprendiz)
 - [📚 Projetos de estudo](#projetos-de-estudo)
   - [Observatório de Pontualidade Aérea](#observatório-de-pontualidade-aérea)
@@ -42,12 +42,12 @@ Os projetos estão organizados pelo que cada um pode fazer por você:
 |---|---|---|---|---|
 | 🛠️ **Ferramenta** | [**Calculadora RTC Fácil**](#calculadora-rtc-fácil) | Empresas, contadores e equipes de ERP | CBS, IBS e Imposto Seletivo da Reforma Tributária com a calculadora oficial da Receita Federal, numa tela simples. | Java, JavaScript |
 | 🛠️ **Ferramenta** | [**JasperLivre**](#jasperlivre) | Equipes de TI, de ERP e desenvolvedores Java | Editor de relatórios JasperReports no formato da página impressa, que compila o `.jasper` com a mesma versão do seu sistema. | Java (Swing) |
-| 🧠 **Em desenvolvimento** | [**Aprendiz**](#aprendiz) | Qualquer pessoa, estudantes de programação e de IA | Assistente pessoal offline que aprende com a sua rotina e com o que você ensina, mostrando cada etapa do que pensa. | Python |
+| 🧠 **IA pessoal** | [**Aprendiz**](#aprendiz) | Qualquer pessoa, estudantes de programação e de IA | Assistente pessoal offline que aprende com a sua rotina e com o que você ensina, mostrando cada etapa do que pensa. Comanda as ferramentas do Projeto Jano. | Python |
 | 📚 **Estudo** | [**Observatório de Pontualidade Aérea**](#observatório-de-pontualidade-aérea) | Quem estuda dados, Oracle PL/SQL e APEX | Pontualidade das companhias aéreas a partir dos dados abertos da ANAC, com aplicação web e API REST. | Oracle PL/SQL, APEX |
 | 📚 **Estudo** | [**HONK!**](#honk) | Quem estuda SQL (e quem gosta de jogos) | Roguelite cômico em xilogravura de cordel: um ganso acordou com ódio. O motor do jogo é um banco de dados. | SQL (DuckDB-WASM), JavaScript |
 
 - **🛠️ Ferramentas:** prontas para usar na sua empresa ou nas suas tarefas, com instalador. O código é aberto e comentado, para você destrinchar, melhorar e adaptar à sua realidade, seja para estudo ou para uso próprio.
-- **🧠 Em desenvolvimento:** projeto de IA totalmente livre e aberto, que já pode ser explorado no código-fonte, mas ainda não tem versão final para o usuário.
+- **🧠 IA pessoal:** projeto de IA totalmente livre e aberto, com instalador para o usuário final (versão de longo suporte, LTS) e o código-fonte comentado para quem quer estudar.
 - **📚 Estudo:** projetos acadêmicos, sem finalidade de produto. Existem para serem abertos, desmontados e entendidos: como cada parte funciona e por que foi feita assim.
 
 ---
@@ -75,7 +75,8 @@ Interface amigável para a [calculadora oficial da Reforma Tributária do Consum
 - montar uma nota item a item, com autocompletar de NCM e sugestão da classificação tributária;
 - comparar a mesma nota em duas datas (2026 × 2027) e ver a carga de hoje ao lado da de depois da reforma, inclusive no Simples Nacional (dentro ou fora do DAS);
 - conferir o XML de uma NF-e ou NFC-e contra a calculadora oficial, item por item, para homologar sistemas emissores;
-- compartilhar a nota por link e exportar para PDF, planilha ou JSON.
+- compartilhar a nota por link e exportar para PDF, planilha ou JSON;
+- pedir ao [Aprendiz](#aprendiz), em português, e ver ele executar na tela: *qual a diferença de imposto do chocolate entre hoje e 01/03/2027*.
 
 **[⬇ Baixar a Calculadora RTC Fácil](https://github.com/Jano-Projects/calculadora-rtc-facil/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`) e Fedora (`.rpm`), além da versão portátil (`.zip`), cada um homologado automaticamente em cada sistema antes de ser publicado.
 
@@ -104,25 +105,29 @@ Editor **livre** de relatórios **JasperReports**, para quem mantém os relatór
 
 ---
 
-## IA pessoal em desenvolvimento
+## IA pessoal
 
 ### Aprendiz
 
-> 🚧 **Em desenvolvimento.** Por enquanto, o Aprendiz está disponível só na versão de desenvolvimento ([aprendiz-dev](https://github.com/Jano-Projects/aprendiz-dev)), para quem quer rodar e explorar o código-fonte.
-
 Projeto de IA **totalmente livre e de código aberto**: um ajudante pessoal **local e offline** que aprende com a sua rotina e com aquilo que você ensina a ele, para te ajudar no dia a dia. Responde exclusivamente com base no conhecimento fornecido pelo próprio usuário: não coleta dados, não acessa a internet e funciona inclusive em máquinas com poucos recursos.
+
+Tem **instaladores com ícone** para Windows, Debian/Ubuntu e Fedora, com o próprio Python embutido: abre pelo menu, sem terminal, sem instalar nada antes e sem internet. A memória fica na pasta do usuário e continua intacta ao atualizar.
+
+**Trabalha junto com as ferramentas do Projeto Jano** (Ponte Jano): com a Calculadora RTC Fácil aberta, o botão *Perguntar ao Aprendiz* abre o assistente ao lado, e ele executa os pedidos na própria tela da calculadora, perguntando o que faltar.
 
 Também foi feito para **estudantes de programação e de IA**: todo o código é comentado em português e mostra cada etapa do raciocínio, para quem quer explorar na prática como funcionam o Processamento de Linguagem Natural e o aprendizado de máquina.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-E65100?style=flat-square)
+![Status](https://img.shields.io/badge/status-LTS-2E7D32?style=flat-square)
 ![Offline](https://img.shields.io/badge/execução-100%25%20offline-37474F?style=flat-square)
 ![PLN](https://img.shields.io/badge/área-PLN-6A1B9A?style=flat-square)
 [![Versão](https://img.shields.io/github/v/release/Jano-Projects/aprendiz-dev?style=flat-square&label=versão&color=4f46e5)](https://github.com/Jano-Projects/aprendiz-dev/releases/latest)
+[![Testes](https://img.shields.io/github/actions/workflow/status/Jano-Projects/aprendiz-dev/testes.yml?style=flat-square&label=testes)](https://github.com/Jano-Projects/aprendiz-dev/actions)
+[![Downloads](https://img.shields.io/github/downloads/Jano-Projects/aprendiz-dev/total?style=flat-square&label=downloads&color=1C2B33)](https://github.com/Jano-Projects/aprendiz-dev/releases)
 
 | Repositório | Conteúdo | Atividade |
 |---|---|---|
-| [**aprendiz-dev**](https://github.com/Jano-Projects/aprendiz-dev) | Código-fonte do aplicativo, integralmente comentado (versão de desenvolvimento). | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/aprendiz-dev?style=flat-square&label=atualizado) |
+| [**aprendiz-dev**](https://github.com/Jano-Projects/aprendiz-dev) | Instaladores para Windows, Debian/Ubuntu e Fedora, versão portátil e o código-fonte do aplicativo, integralmente comentado. | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/aprendiz-dev?style=flat-square&label=atualizado) |
 | [**aprendiz-addons**](https://github.com/Jano-Projects/aprendiz-addons) | Loja oficial de addons: bases de conhecimento prontas para importar no aplicativo. | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/aprendiz-addons?style=flat-square&label=atualizado) |
 
 <details>
@@ -141,6 +146,8 @@ Também foi feito para **estudantes de programação e de IA**: todo o código �
 | Busca em grafo | Percurso da "teia de porquês" entre os addons, até a raiz de cada resposta |
 
 </details>
+
+**[⬇ Baixar o Aprendiz](https://github.com/Jano-Projects/aprendiz-dev/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`) e Fedora (`.rpm`), além das versões portáteis (`.zip` e `.tar.gz`), cada um homologado automaticamente em cada sistema antes de ser publicado.
 
 ---
 
@@ -200,7 +207,7 @@ O jogo não tem fim: são cinco mundos por ciclo (Parque, Fazenda, Feira, Shoppi
 | Ubuntu (versão atual) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Debian (estável) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | macOS | — | — | — | — | ✅ |
-| **Instalador com ícone** | ✅ | ✅ | — | — | ✅ |
+| **Instalador com ícone** | ✅ | ✅ | ✅ | — | ✅ |
 
 ---
 
