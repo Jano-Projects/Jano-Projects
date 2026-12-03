@@ -99,7 +99,8 @@ Editor **livre** de relatórios **JasperReports**, para quem mantém os relatór
 - abrir um `.jrxml` e ver a folha em tamanho real, com margens, réguas em centímetros e a prévia da página impressa;
 - mover, redimensionar e formatar textos e campos, criar colunas a partir dos campos da consulta SQL e trocar entre retrato e paisagem;
 - editar o mesmo relatório em XML, sempre sincronizado com o designer;
-- compilar o `.jasper` com a versão do JasperReports do seu sistema, inclusive importando as bibliotecas da pasta do próprio ERP.
+- compilar o `.jasper` com a versão do JasperReports do seu sistema, inclusive importando as bibliotecas da pasta do próprio ERP;
+- pedir ao [Aprendiz](#aprendiz), em português: *cria um relatório novo com grupos em paisagem*. Ele pergunta o título e os campos, monta o relatório numa aba nova e, se você pedir, salva e compila.
 
 **[⬇ Baixar o JasperLivre](https://github.com/Jano-Projects/jasperlivre/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`) e Fedora (`.rpm`), cada um homologado automaticamente antes de ser publicado, com a compilação de um relatório de verdade.
 
@@ -113,7 +114,7 @@ Projeto de IA **totalmente livre e de código aberto**: um ajudante pessoal **lo
 
 Tem **instaladores com ícone** para Windows, Debian/Ubuntu e Fedora, com o próprio Python embutido: abre pelo menu, sem terminal, sem instalar nada antes e sem internet. A memória fica na pasta do usuário e continua intacta ao atualizar.
 
-**Trabalha junto com as ferramentas do Projeto Jano** (Ponte Jano): com a Calculadora RTC Fácil aberta, o botão *Perguntar ao Aprendiz* abre o assistente ao lado, e ele executa os pedidos na própria tela da calculadora, perguntando o que faltar.
+**Trabalha junto com as ferramentas do Projeto Jano** (Ponte Jano): na Calculadora RTC Fácil e no JasperLivre, o botão *Perguntar ao Aprendiz* abre o assistente ao lado, e ele executa os pedidos na própria ferramenta, perguntando o que faltar: compara o imposto de um produto em duas datas, monta um relatório novo, compila o `.jasper`.
 
 Também foi feito para **estudantes de programação e de IA**: todo o código é comentado em português e mostra cada etapa do raciocínio, para quem quer explorar na prática como funcionam o Processamento de Linguagem Natural e o aprendizado de máquina.
 
