@@ -158,20 +158,22 @@ Projetos **acadêmicos**, sem finalidade de produto: foram feitos para serem des
 
 ### Observatório de Pontualidade Aérea
 
-Análise aberta da pontualidade das companhias aéreas no Brasil, construída sobre os dados oficiais da ANAC (Voo Regular Ativo). Os arquivos mensais são carregados, validados e organizados em um **modelo dimensional no Oracle**, com toda a regra de negócio em **PL/SQL testado com utPLSQL**. Uma aplicação web em **Oracle APEX** e uma **API REST (ORDS)** mostram os indicadores por mês, companhia, aeroporto, hora e dia da semana.
+Análise aberta da pontualidade das companhias aéreas no Brasil, construída sobre os dados oficiais da ANAC (Voo Regular Ativo). Os arquivos mensais são carregados, validados e organizados em um **modelo dimensional no Oracle**, com toda a regra de negócio em **PL/SQL testado com utPLSQL**. Uma aplicação web em **Oracle APEX** e uma **API REST (ORDS)** mostram os indicadores por mês, companhia, aeroporto, hora e dia da semana, e um **programa desktop em Free Pascal (Lazarus)** mostra as mesmas telas lendo o banco direto.
 
-**O que dá para estudar:** carga e validação de arquivos públicos, modelagem dimensional (*star schema*), regras de negócio em PL/SQL com testes unitários, e a publicação dos dados numa aplicação APEX e numa API REST.
+**O que dá para estudar:** carga e validação de arquivos públicos, modelagem dimensional (*star schema*), regras de negócio em PL/SQL com testes unitários, e a publicação dos mesmos dados numa aplicação APEX, numa API REST e num programa desktop nativo.
 
 ![Oracle](https://img.shields.io/badge/Oracle%20AI%20Database-26ai-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-utPLSQL-F80000?style=flat-square)
 ![APEX](https://img.shields.io/badge/Oracle%20APEX-24.2-C74634?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Lazarus](https://img.shields.io/badge/Lazarus-Free%20Pascal-2E5C9A?style=flat-square)
 ![Dados](https://img.shields.io/badge/dados-ANAC%20(abertos)-0B4F8A?style=flat-square)
 
 | Repositório | Conteúdo | Atividade |
 |---|---|---|
 | [**aviation-otp-observatory**](https://github.com/Jano-Projects/aviation-otp-observatory) | Banco Oracle em Docker, carga validada dos arquivos da ANAC, *star schema* e testes utPLSQL. | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/aviation-otp-observatory?style=flat-square&label=atualizado) |
 | [**aviation-otp-apex**](https://github.com/Jano-Projects/aviation-otp-apex) | Aplicação web em Oracle APEX e API REST em ORDS sobre o observatório. | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/aviation-otp-apex?style=flat-square&label=atualizado) |
+| [**aviation-otp-desktop**](https://github.com/Jano-Projects/aviation-otp-desktop) | As mesmas telas num programa desktop em Free Pascal (Lazarus), para Windows e Linux, lendo o Oracle direto. | ![Último commit](https://img.shields.io/github/last-commit/Jano-Projects/aviation-otp-desktop?style=flat-square&label=atualizado) |
 
 De janeiro a julho de 2026: **591.381 voos** carregados, nenhum rejeitado pela validação, com pontualidade mensal entre 80,7% e 85,3% (chegada até 15 minutos após o horário). Documentação em inglês, com guias de instalação em português.
 
