@@ -76,16 +76,16 @@ Interface amigável para a [calculadora oficial da Reforma Tributária do Consum
 - comparar a mesma nota em duas datas (2026 × 2027) e ver a carga de hoje ao lado da de depois da reforma, inclusive no Simples Nacional (dentro ou fora do DAS);
 - conferir o XML de uma NF-e ou NFC-e contra a calculadora oficial, item por item, para homologar sistemas emissores;
 - compartilhar a nota por link e exportar para PDF, planilha ou JSON;
-- pedir ao [Aprendiz](#aprendiz), em português, e ver ele executar na tela: *qual a diferença de imposto do chocolate entre hoje e 01/03/2027*.
+- pedir ao [Aprendiz](#aprendiz), em português, e ver ele executar na tela, com os tributos antigos e os novos: *compara o imposto da cerveja de SP para BA entre hoje e 01/03/2027, para consumidor final*.
 
 **[⬇ Baixar a Calculadora RTC Fácil](https://github.com/Jano-Projects/calculadora-rtc-facil/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`) e Fedora (`.rpm`), além da versão portátil (`.zip`), cada um homologado automaticamente em cada sistema antes de ser publicado.
 
 ### JasperLivre
 
-Editor **livre** de relatórios **JasperReports**, para quem mantém os relatórios `.jrxml` de ERPs e sistemas internos sem depender do Jaspersoft Studio, que fechou o código a partir da versão 6.21. Mostra o relatório **no formato da página impressa**, em retrato ou paisagem, com as seções empilhadas como no Crystal Reports, e **compila o `.jasper` com a mesma versão da biblioteca usada pelo seu sistema**, detectada sozinha ao abrir o arquivo. Tem **instaladores com ícone** para Windows, Debian/Ubuntu e Fedora, com o Java e o JasperReports embutidos: abre pelo menu, sem terminal e sem internet.
+Editor **livre** de relatórios **JasperReports**, para quem mantém os relatórios `.jrxml` de ERPs e sistemas internos sem depender do Jaspersoft Studio, que fechou o código a partir da versão 6.21. Mostra o relatório **no formato da página impressa**, em retrato ou paisagem, com as seções empilhadas como no Crystal Reports, e **compila o `.jasper` com a mesma versão da biblioteca usada pelo seu sistema**, detectada sozinha ao abrir o arquivo. Tem **instaladores com ícone** para Windows, Debian/Ubuntu e Fedora (e para macOS, em fase experimental), com o Java e o JasperReports embutidos: abre pelo menu, sem terminal e sem internet.
 
 ![Java](https://img.shields.io/badge/Java-Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JasperReports](https://img.shields.io/badge/JasperReports-6.x-2F6FB2?style=flat-square)
+![JasperReports](https://img.shields.io/badge/JasperReports-6.x%20e%207.x-2F6FB2?style=flat-square)
 ![Área](https://img.shields.io/badge/área-relatórios%20e%20ERP-37474F?style=flat-square)
 [![Versão](https://img.shields.io/github/v/release/Jano-Projects/jasperlivre?style=flat-square&label=versão&color=2F6FB2)](https://github.com/Jano-Projects/jasperlivre/releases/latest)
 [![Testes](https://img.shields.io/github/actions/workflow/status/Jano-Projects/jasperlivre/testes.yml?style=flat-square&label=testes)](https://github.com/Jano-Projects/jasperlivre/actions)
@@ -98,11 +98,11 @@ Editor **livre** de relatórios **JasperReports**, para quem mantém os relatór
 **O que dá para fazer:**
 - abrir um `.jrxml` e ver a folha em tamanho real, com margens, réguas em centímetros e a prévia da página impressa;
 - mover, redimensionar e formatar textos e campos, criar colunas a partir dos campos da consulta SQL e trocar entre retrato e paisagem;
-- editar o mesmo relatório em XML, sempre sincronizado com o designer;
+- editar o mesmo relatório em XML, sempre sincronizado com o designer, inclusive os relatórios no formato do JasperReports 7;
 - compilar o `.jasper` com a versão do JasperReports do seu sistema, inclusive importando as bibliotecas da pasta do próprio ERP;
-- pedir ao [Aprendiz](#aprendiz), em português: *cria um relatório novo com grupos em paisagem*. Ele pergunta o título e os campos, monta o relatório numa aba nova e, se você pedir, salva e compila.
+- pedir ao [Aprendiz](#aprendiz), em português: *cria um relatório novo com grupos em paisagem*, *agrupa por cliente*, *adiciona o total de valor por grupo*, *numera as páginas*, *confere as fórmulas*. Ele executa no editor, e cada pedido se desfaz com um Ctrl+Z.
 
-**[⬇ Baixar o JasperLivre](https://github.com/Jano-Projects/jasperlivre/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`) e Fedora (`.rpm`), cada um homologado automaticamente antes de ser publicado, com a compilação de um relatório de verdade.
+**[⬇ Baixar o JasperLivre](https://github.com/Jano-Projects/jasperlivre/releases/latest)**: instaladores para Windows (`.exe`), Debian/Ubuntu (`.deb`), Fedora (`.rpm`) e macOS (`.dmg`, experimental), cada um homologado automaticamente antes de ser publicado, com a compilação de um relatório de verdade.
 
 ---
 
@@ -114,7 +114,7 @@ Projeto de IA **totalmente livre e de código aberto**: um ajudante pessoal **lo
 
 Tem **instaladores com ícone** para Windows, Debian/Ubuntu e Fedora, com o próprio Python embutido: abre pelo menu, sem terminal, sem instalar nada antes e sem internet. A memória fica na pasta do usuário e continua intacta ao atualizar.
 
-**Trabalha junto com as ferramentas do Projeto Jano** (Ponte Jano): na Calculadora RTC Fácil e no JasperLivre, o botão *Perguntar ao Aprendiz* abre o assistente ao lado, e ele executa os pedidos na própria ferramenta, perguntando o que faltar: compara o imposto de um produto em duas datas, monta um relatório novo, compila o `.jasper`.
+**Trabalha junto com as ferramentas do Projeto Jano** (Ponte Jano): na Calculadora RTC Fácil e no JasperLivre, o botão *Perguntar ao Aprendiz* abre o assistente ao lado, e ele executa os pedidos na própria ferramenta, perguntando o que faltar: compara o imposto de um produto em duas datas, monta um relatório novo, compila o `.jasper`. Também tira dúvidas complexas sobre essas ferramentas, considerando o caso de quem pergunta, e oferece o pedido já pronto num botão.
 
 Também foi feito para **estudantes de programação e de IA**: todo o código é comentado em português e mostra cada etapa do raciocínio, para quem quer explorar na prática como funcionam o Processamento de Linguagem Natural e o aprendizado de máquina.
 
